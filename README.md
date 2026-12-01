@@ -20,6 +20,8 @@
 
 > **وضعیت پروژه:** این کتابخانه در حال توسعه است و APIهای آن ممکن است تغییر کنند. طبق مستندات فعلی، CH585، CH592 و CH582 روی سخت‌افزار آزمایش شده‌اند؛ این موضوع به معنی تکمیل تمام درایورها نیست.
 
+<p align="center"><img src="Images/GitHub-Assets/MES-Project-Card.svg" width="100%" alt="نمای کلی کتابخانه Rust HAL برای WCH CH5xx"></p>
+
 ## تصاویر مرجع CH585
 
 <p align="center"><img src="image/SelectionGuide.jpg" width="92%" alt="راهنمای انتخاب و مقایسه میکروکنترلرهای CH585 و CH584"></p>
@@ -64,6 +66,8 @@
 | Embassy Time Driver | مبتنی بر SysTick یا TMR0 تا TMR3 |
 | Timer Count / PWM / Capture / DMA | آزمایشی |
 | USB Host / BLE / NFC | هنوز پیاده‌سازی نشده |
+
+<p align="center"><img src="Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="وضعیت درایورها و منابع کتابخانه ch5xx-hal"></p>
 
 ## شروع سریع
 
